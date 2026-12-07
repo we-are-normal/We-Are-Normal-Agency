@@ -9,10 +9,6 @@ Creative • Strategy • Content • Performance
 </p>
 
 <p align="center">
-<em>«إحنا عاديين، تسويقك مش عادي.»</em>
-</p>
-
-<p align="center">
 DEPI · Digital Egypt Pioneers Initiative · Round 5 · Digital Marketing & Art Track · Graduation Project 2026
 </p>
 
