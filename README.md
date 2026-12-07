@@ -12,6 +12,10 @@ Creative • Strategy • Content • Performance
 DEPI · Digital Egypt Pioneers Initiative · Round 5 · Digital Marketing & Art Track · Graduation Project 2026
 </p>
 
+<p align="center">
+Public submission of the We're Normal graduation project.
+</p>
+
 ---
 
 ## About
@@ -69,6 +73,14 @@ From **143 followers to 1.4K**.
 - Instagram: followers from 13 to 70, posts from 0 to 30
 
 All figures come from Meta Business Suite reports and campaign results.
+
+---
+
+## Project at a Glance
+
+<p align="center">
+  <img src="We-Are-Normal-Project-Infographic.png" alt="We're Normal project summary infographic" width="100%">
+</p>
 
 ---
 
