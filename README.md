@@ -1,59 +1,113 @@
 <p align="center">
-  <img src="banner.jpg" alt="We Are Normal Banner" width="100%">
+  <img src="banner.jpg" alt="We're Normal | Digital Marketing Agency" width="100%">
 </p>
 
-<h1 align="center">We Are Normal Digital Marketing Agency</h1>
+<h1 align="center">We're Normal | Digital Marketing Agency</h1>
 
 <p align="center">
 Creative • Strategy • Content • Performance
 </p>
 
----
+<p align="center">
+<em>«إحنا عاديين، تسويقك مش عادي.»</em>
+</p>
 
-## What We Do
-
-Helping businesses grow through creative branding, strategic marketing, content creation, social media management, performance marketing, and video production.
+<p align="center">
+DEPI · Digital Egypt Pioneers Initiative · Round 5 · Digital Marketing & Art Track · Graduation Project 2026
+</p>
 
 ---
 
 ## About
 
-We Are Normal is a full-service digital marketing agency dedicated to helping businesses grow through creative strategies, data-driven marketing, and innovative digital solutions.
+We're Normal is a digital marketing agency working with five real businesses across four governorates in Egypt. Every project starts with the business owner and the people around them, then builds one clear strategy, plus the content and paid media that execute it. No templates, no borrowed ideas.
 
 ---
 
-## Our Services
+## The Challenge
 
+Small businesses outside the big cities usually face the same four problems:
+
+- Weak branding that doesn't stand out
+- Low reach and low engagement on social media
+- No clear marketing strategy behind the posts
+- No consistent content or measurement
+
+---
+
+## Our Solution
+
+One integrated plan per client: positioning, brand identity, content strategy, content production, paid media, and reporting, all built around the client's real audience and location.
+
+---
+
+## Services
+
+Seven services, one plan:
+
+- Social Media Management
 - Branding
-- Marketing Strategy
 - Content Strategy
 - Content Creation
-- Social Media Management
-- Performance Marketing
-- Graphic Design
-- Video Production
+- Media Buying (Paid Ads)
 - SEO
+- Google Business Profile
 
 ---
 
-# Contact
+## Client Work & Results
 
-*Email:* we.are.normal11@gmail.com
+| Client | Sector | Location | Top result |
+|---|---|---|---|
+| Dr. Sara Gamal Shamoun | Dental clinic | Sandion, Qalyubia | **137.8K** organic views |
+| Wanas Cafe | Family cafe | Sandion, Qalyubia | **113.7K** organic views |
+| Dr. Enas Ali | Dermatology & aesthetics | 6th of October, Giza | **157** Facebook followers (up from 55) |
+| Abdelwahab Moamen Pharmacy | Pharmacy (new page) | Taha Boush, Beni Suef | **99** organic followers |
+| Al Bokhari Grills | Grill restaurant | Zagazig, Sharqia | **404K** views, paid and organic |
+
+### Case: Dr. Sara Gamal Shamoun
+
+From **143 followers to 1.4K**.
+
+- Facebook: posts from 2 to 55
+- Instagram: followers from 13 to 70, posts from 0 to 30
+
+All figures come from Meta Business Suite reports and campaign results.
+
+---
+
+## What We Produced
+
+- 180 designs
+- 30 videos
+- 5 + 2 visual identities
+
+---
+
+## Files in This Repository
+
+| File | What it is |
+|---|---|
+| `We-Are-Normal-Presentation.pptx` | Full project presentation (45 slides) |
+| `We-Are-Normal-Presentation.pdf` | The same presentation as PDF, for quick reading |
+| `We-Are-Normal-Project-Infographic.png` | One-page project summary infographic |
 
 ---
 
 ## Team
 
-### Team Leader
+**Team Leader:** Mohamed Atef
 
-Mohamed Atef
+**Team:** Israa Ibrahim · Marwa Saeed · Yasmin Mahmoud · Roba Emad
 
-### Team Members
+Under the guidance of **Dr. Amr Naeem**, DEPI · Digital Egypt Pioneers Initiative.
 
-- Israa Ibrahim
-- Marwa Saeed
-- Yasmin Mahmoud
-- Roba Emad
 ---
 
-© 2026 We Are Normal Digital Marketing Agency. All Rights Reserved.
+## Contact
+
+**Email:** we.are.normal11@gmail.com
+
+---
+
+© 2026 We're Normal Digital Marketing Agency. All Rights Reserved.
